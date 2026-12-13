@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP7 - Console Tableau (JSON)</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="form_container">
+        <h2>Console Tableau</h2>
+        <!-- Données lues depuis MySQL, affichées en JSON (voir slides 41, 90) -->
+        <pre>{{ data_json }}</pre>
+        <a href="/"><button type="button" class="btn-consol">Retour</button></a>
+    </div>
+</body>
+</html>

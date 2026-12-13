@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP7 - Python/Flask + MySQL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="table_container">
+        <table>
+            <thead>
+                <tr>
+                    <th class="col_number">N°</th>
+                    <th class="col_text">Nom</th>
+                    <th class="col_text">Prénom</th>
+                    <th class="col_number">Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Autant de <tr> que de lignes lues dans la BD (voir slide 91) -->
+                {% for p in persons %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ p.nom }}</td>
+                    <td>{{ p.prenom }}</td>
+                    <td>{{ p.points }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div id="container_summary">
+            <p>{{ lignes }} ligne(s)</p>
+            <p>Total point(s)= {{ points }}</p>
+        </div>
+        <div id="container_btn">
+            <div>
+                <a href="/formAdd"><button class="btn-add">Ajouter</button></a>
+                <a href="/formUpdate"><button class="btn-consol">Mettre à jour</button></a>
+                <a href="/formDelete"><button class="btn-del">Supprimer</button></a>
+            </div>
+            <a href="/dataJson"><button class="btn-consol">Console Tableau</button></a>
+        </div>
+    </div>
+</body>
+</html>

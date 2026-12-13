@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP7 - Ajouter une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="form_container">
+        <!-- Formulaire POST /addPerson (voir slide 107 / Exo12) -->
+        <form action="/addPerson" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_nom">Nom:</label>
+                <input type="text" name="valNom" id="form_nom" class="form_field" required>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_prenom">Prénom:</label>
+                <input type="text" name="valPrenom" id="form_prenom" class="form_field" required>
+            </div>
+            <div class="form_group">
+                <label class="form_label" for="form_points">Points:</label>
+                <!-- step="any" car points est de type FLOAT (Exo6) -->
+                <input type="number" step="any" name="valPoints" id="form_points" class="form_field" required>
+            </div>
+            {% if erreur %}<p style="color:red;">{{ erreur }}</p>{% endif %}
+            <button type="submit" class="btn-add">Ajouter</button>
+            <a href="/"><button type="button" class="btn-del">Annuler</button></a>
+        </form>
+    </div>
+</body>
+</html>

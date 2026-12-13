@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TP7 - Supprimer une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="form_container">
+        <!-- Formulaire POST /deletePerson (voir Exo14) -->
+        <form action="/deletePerson" method="POST">
+            <div class="form_group">
+                <label class="form_label" for="form_id">ID:</label>
+                <input type="number" name="valId" id="form_id" class="form_field" required>
+            </div>
+            {% if erreur %}<p style="color:red;">{{ erreur }}</p>{% endif %}
+            <button type="submit" class="btn-del">Supprimer</button>
+            <a href="/"><button type="button" class="btn-consol">Annuler</button></a>
+        </form>
+    </div>
+</body>
+</html>

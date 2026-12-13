@@ -1,0 +1,64 @@
+#table_container {
+    font-family: Calibri, sans-serif;
+    text-align: center;
+    margin: 20px auto;
+    width: 75%;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    background-color: #1e7ab5;
+    color: white;
+    padding: 8px;
+    border: 1px solid #b0c4d1;
+}
+
+td {
+    border: 1px solid #cfd8de;
+    padding: 8px;
+}
+.col_number { width: 8%; }
+.col_text   { width: 36%; text-align: left; }
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #efefef;
+    font-style: italic;
+    padding: 8px;
+    border: 1px solid #cfd8de;
+    border-top: none;
+}
+
+#container_summary p { margin: 0; }
+
+
+#form_container {
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #cfd8de;
+    border-bottom: none;
+}
+
+.form_group { margin: 6px 0; }
+
+.form_label {
+    display: inline-block;
+    width: 60px;
+    font-weight: bold;
+}
+
+.form_field { width: 180px; }
+.btn-add   { background-color: #1e9c1e; color: white; border: none; padding: 6px 14px; cursor: pointer; }
+.btn-del   { background-color: #d81e1e; color: white; border: none; padding: 6px 14px; cursor: pointer; }
+.btn-consol{ background-color: #c8a415; color: white; border: none; padding: 6px 14px; cursor: pointer; }
+
+#container_btn {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    border: 1px solid #cfd8de;
+    border-top: none;
+}
